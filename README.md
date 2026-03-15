@@ -1,16 +1,25 @@
-## Hi there 👋
+# Ahmed Zahra
 
-<!--
-**HamoudaMan/HamoudaMan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student (L3) at Université Gustave Eiffel  
+Interested in backend development, APIs and data systems.
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python • Java • C • SQL • TypeScript
+
+FastAPI • Angular • PostgreSQL • Git • Azure
+
+## Projects
+
+**AAV Backend API – FastAPI**  
+REST API with CRUD endpoints and data validation using Pydantic.
+
+**SQL Data Warehouse – PostgreSQL**  
+Data warehouse project with ETL pipeline and Bronze/Silver/Gold layers.
+
+**BackpackHero – Java OOP**  
+Object-oriented game project developed during my L3 coursework.
+
+## GitHub Stats
+
+Learning backend development, databases and software engineering.
